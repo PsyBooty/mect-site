@@ -31,7 +31,7 @@
       { "rotulo": "Presença Online", "detalhe": "Site, posts para Instagram e SEO", "url": "https://mect.com.br/produtos/#presenca-online", "icone": "site" }
     ] }
   ],
-  "redes": [],
+  "redes": [{ "rotulo": "Instagram", "icone": "instagram", "url": "https://www.instagram.com/mecttecnologia/" }, { "rotulo": "LinkedIn", "icone": "linkedin", "url": "https://www.linkedin.com/company/mect-tecnologia-ltd/" }],
   "rodape": "MECT TECNOLOGIA LTDA · CNPJ 66.662.050/0001-42",
   "robots": "noindex, follow",
   "ga4": false
