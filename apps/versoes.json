@@ -1,0 +1,11 @@
+{
+  "_leia": "Build publicado em cada loja, por app. O app mostra 'Tem versão nova' quando o dele é menor. Troque o número SÓ depois que a loja aprovar e publicar. 0 = não avisa. iOS sem 'link' também não avisa.",
+  "app.mect.qualiguide.iog": {
+    "android": { "build": 38 },
+    "ios": { "build": 0 }
+  },
+  "app.mect.qualiguide.ihg": {
+    "android": { "build": 36 },
+    "ios": { "build": 0 }
+  }
+}
